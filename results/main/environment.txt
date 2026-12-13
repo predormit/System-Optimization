@@ -1,0 +1,9 @@
+ProductName:		macOS
+ProductVersion:		26.1
+BuildVersion:		25B78
+CPU metadata unavailable
+Apple clang version 16.0.0 (clang-1600.0.26.6)
+Target: arm64-apple-darwin25.1.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+Python 3.13.2

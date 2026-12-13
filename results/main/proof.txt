@@ -1,0 +1,3 @@
+PASS: 289 scalar input pairs, 64 symbolic terms with coefficient 1, maximum 16384 < 2^24.
+Scope: mathematical reduction model on integer features 0..16. Assumes IEEE binary32 and the stated lane mapping.
+PASS: 1797 Top-10 certificates (strict order, exact scores, boundary dominates all excluded rows). Boundary ties: 95

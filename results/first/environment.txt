@@ -1,0 +1,5 @@
+Apple M4, 10 physical cores, 24 GiB RAM
+macOS 26.1 (25B78) arm64
+Apple clang version 16.0.0 (clang-1600.0.26.6)
+Python 3.12.7 (summary only)
+clang++ -std=c++17 -O3 -Wall -Wextra -framework Accelerate search.cpp -o search
